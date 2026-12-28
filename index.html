@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#050b18"><meta name="description" content="JARVIS ULTRA 3D — مساعدك الذكي على كل أجهزتك"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="icon" type="image/svg+xml" href="icon.svg"><link rel="apple-touch-icon" href="icon.svg">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+  <title>JARVIS ULTRA 3D</title>
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <header class="topbar"><div class="brand"><span class="brand-mark">J</span><div><strong>JARVIS <em>ULTRA</em></strong><small>PERSONAL AI SYSTEM · 3D INTERFACE</small></div></div><div class="top-actions"><button class="install-btn" id="installBtn" type="button">＋ تثبيت التطبيق</button><div class="status"><i></i> النظام جاهز</div></div></header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">◈ واجهة الذكاء الاصطناعي ◈</div>
+      <h1>مرحباً بكِ في <span>JARVIS ULTRA</span></h1>
+      <p>مركزك الذكي للتعلّم والإبداع والتنظيم · محرك سحابي قابل للربط</p>
+      <div class="orb-wrap"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div><div class="orb"><div class="orb-core"></div><span>J</span></div><div class="orb-glow"></div></div>
+      <div class="listening" id="systemState"><b></b> بانتظار أوامرك</div>
+    </section>
+    <section class="panel chat-panel">
+      <div class="panel-head"><div><span class="tiny-label">تواصل مباشر</span><h2>محادثة JARVIS</h2></div><div class="head-actions"><button class="ghost" id="speakBtn" type="button">🔊 استمع</button><button class="ghost" id="clearChat" type="button">مسح المحادثة</button></div></div>
+      <div class="messages" id="messages" aria-live="polite"><div class="msg bot"><b>JARVIS</b><p>أهلاً! أنا واجهة JARVIS ULTRA. أستطيع مساعدتك في التخطيط والتعلّم والأفكار. اربطي لاحقاً نموذج ذكاء اصطناعي لتفعيل المحادثة الذكية الكاملة.</p></div></div>
+      <form id="chatForm" class="composer"><input id="prompt" autocomplete="off" placeholder="اكتبي رسالتك هنا…" aria-label="رسالتك"><button class="mic" id="micBtn" type="button" aria-label="إملاء صوتي">🎙</button><button class="send" id="sendBtn" type="submit">إرسال <span>➤</span></button></form>
+      <div class="hint">الإملاء الصوتي يعتمد على دعم المتصفح واللغة.</div>
+    </section>
+    <section class="tools-grid">
+      <article class="panel tool"><div class="tool-icon">✧</div><div><h3>مركز المهام</h3><p>اكتبي مهامك وتابعي إنجازها على هذا الجهاز.</p></div><form id="taskForm" class="task-form"><input id="taskInput" placeholder="مهمة جديدة…" aria-label="مهمة جديدة"><button type="submit">＋</button></form><ul id="taskList" class="task-list"></ul></article>
+      <article class="panel tool"><div class="tool-icon">◉</div><div><h3>الأدوات الذكية</h3><p>مساحة جاهزة للتوسّع وربط الخدمات.</p></div><div class="chips"><span>التعلّم</span><span>الكتابة</span><span>التخطيط</span><span>البحث</span></div></article>
+    </section>
+    <footer>JARVIS ULTRA 3D <span>·</span> نسخة تطبيق متعدد الأجهزة 0.5.0</footer>
+  </main>
+  <script src="app.js"></script>
+</body></html>
